@@ -1,28 +1,130 @@
 {
- "since": "2026-11-30T22:53:58+00:00",
- "generatedAt": "2026-12-01T11:08:28+00:00",
+ "since": "2026-12-01T11:08:28+00:00",
+ "generatedAt": "2026-12-02T07:13:59+00:00",
  "nodeChanges": [
   {
-   "id": "fiscalworry",
-   "name": "财政信用担忧指数",
+   "id": "gold",
+   "name": "黄金",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "usdjpy",
+   "name": "美元兑日元",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "gbpusd",
+   "name": "英镑兑美元",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "rrp",
+   "name": "美联储隔夜逆回购(RRP)",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "oil",
+   "name": "原油(WTI)",
    "from": "ELEVATED",
    "to": "NORMAL"
   },
   {
-   "id": "sox",
-   "name": "美国半导体指数(SOX)",
+   "id": "spx",
+   "name": "标普500",
    "from": "NORMAL",
    "to": "ELEVATED"
   },
   {
-   "id": "silver",
-   "name": "白银",
+   "id": "fiscalworry",
+   "name": "财政信用担忧指数",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "sox",
+   "name": "美国半导体指数(SOX)",
    "from": "ELEVATED",
    "to": "NORMAL"
+  },
+  {
+   "id": "liqcrisis",
+   "name": "全球流动性危机状态",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "reflation",
+   "name": "再通胀状态",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "riskoff",
+   "name": "Risk-off状态",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "crb",
+   "name": "CRB商品指数",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "inddemand",
+   "name": "工业品需求(合成指标)",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "geopolitics",
+   "name": "地缘政治风险指数",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "us3m",
+   "name": "美国3个月国库券收益率",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "jolts",
+   "name": "JOLTS职位空缺",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "bankloans",
+   "name": "美国商业银行贷款(同比)",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "brent",
+   "name": "Brent原油",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "silver",
+   "name": "白银",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "tlt",
+   "name": "美国长期国债指数(TLT)",
+   "from": "NORMAL",
+   "to": "ELEVATED"
   }
  ],
  "pathChanges": [
-  "路径E · 流动性冲击: INACTIVE → PARTIAL"
+  "路径E · 流动性冲击: PARTIAL → ACTIVE"
  ],
  "divAdded": [],
  "divRemoved": []
