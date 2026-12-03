@@ -105,7 +105,7 @@
   "relation": "negative",
   "mechanism": "实际利率与黄金的传统负相关本期失效:同步上行",
   "strength": 0.8,
-  "status": "INACTIVE"
+  "status": "ACTIVE"
  },
  {
   "id": "e_10y_dxy",
@@ -159,7 +159,7 @@
   "relation": "positive",
   "mechanism": "政策路径预期锚定短端",
   "strength": 0.8,
-  "status": "INACTIVE"
+  "status": "ACTIVE"
  },
  {
   "id": "e_2y_10y",
@@ -600,7 +600,7 @@
   "relation": "negative",
   "mechanism": "RRP消耗缓冲银行准备金",
   "strength": 0.35,
-  "status": "INACTIVE"
+  "status": "DIVERGENCE"
  },
  {
   "id": "e_fci_spx",
@@ -609,7 +609,7 @@
   "relation": "negative",
   "mechanism": "金融条件收紧压制风险资产",
   "strength": 0.6,
-  "status": "ACTIVE"
+  "status": "INACTIVE"
  },
  {
   "id": "e_hy_fci",
@@ -735,7 +735,7 @@
   "relation": "positive",
   "mechanism": "债务上限博弈放大财政担忧",
   "strength": 0.4,
-  "status": "DIVERGENCE"
+  "status": "INACTIVE"
  },
  {
   "id": "e_fci_hy2",
@@ -753,7 +753,7 @@
   "relation": "positive",
   "mechanism": "货币市场利率传导",
   "strength": 0.3,
-  "status": "INACTIVE"
+  "status": "ACTIVE"
  },
  {
   "id": "e_3m_2y",
@@ -762,7 +762,7 @@
   "relation": "positive",
   "mechanism": "短端政策锚向2Y传导",
   "strength": 0.5,
-  "status": "INACTIVE"
+  "status": "ACTIVE"
  },
  {
   "id": "e_2y_5y",
@@ -771,7 +771,7 @@
   "relation": "positive",
   "mechanism": "曲线中段联动",
   "strength": 0.6,
-  "status": "INACTIVE"
+  "status": "ACTIVE"
  },
  {
   "id": "e_5y_10y",
@@ -807,7 +807,7 @@
   "relation": "positive",
   "mechanism": "名义分解到中段实际利率",
   "strength": 0.4,
-  "status": "INACTIVE"
+  "status": "ACTIVE"
  },
  {
   "id": "e_5yreal_10yreal",
@@ -816,7 +816,7 @@
   "relation": "positive",
   "mechanism": "实际利率曲线联动",
   "strength": 0.5,
-  "status": "INACTIVE"
+  "status": "ACTIVE"
  },
  {
   "id": "e_cpi_cuts",
@@ -852,7 +852,7 @@
   "relation": "negative",
   "mechanism": "降息预期回吐推升短端",
   "strength": 0.8,
-  "status": "INACTIVE"
+  "status": "ACTIVE"
  },
  {
   "id": "e_cuts_fedpath",
@@ -879,7 +879,7 @@
   "relation": "positive",
   "mechanism": "实际利差吸引资本流入(当前被财政担忧压制)",
   "strength": 0.6,
-  "status": "INACTIVE"
+  "status": "ACTIVE"
  },
  {
   "id": "e_fisc_deficit",
@@ -1599,7 +1599,7 @@
   "relation": "positive",
   "mechanism": "波动率曲面联动",
   "strength": 0.6,
-  "status": "INACTIVE"
+  "status": "ACTIVE"
  },
  {
   "id": "e_hydef_hy",
@@ -1707,7 +1707,7 @@
   "relation": "negative",
   "mechanism": "实际利率同样定价白银",
   "strength": 0.4,
-  "status": "INACTIVE"
+  "status": "ACTIVE"
  },
  {
   "id": "e_alu_comidx",
@@ -1788,7 +1788,7 @@
   "relation": "negative",
   "mechanism": "负Gamma放大现实波动",
   "strength": 0.5,
-  "status": "INACTIVE"
+  "status": "ACTIVE"
  },
  {
   "id": "e_cta_spx",
@@ -1797,7 +1797,7 @@
   "relation": "positive",
   "mechanism": "趋势资金顺势加压",
   "strength": 0.4,
-  "status": "ACTIVE"
+  "status": "INACTIVE"
  },
  {
   "id": "e_buyback_spx",
@@ -1977,7 +1977,7 @@
   "relation": "positive",
   "mechanism": "流动性危机=美元荒",
   "strength": 0.7,
-  "status": "ACTIVE"
+  "status": "INACTIVE"
  },
  {
   "id": "e_dxy_hyspread",
@@ -2004,7 +2004,7 @@
   "relation": "conditional",
   "mechanism": "冲击初期黄金同跌, 后期避险",
   "strength": 0.5,
-  "status": "ACTIVE"
+  "status": "INACTIVE"
  },
  {
   "id": "e_refl_oil",

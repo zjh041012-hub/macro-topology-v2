@@ -1,70 +1,136 @@
 {
- "since": "2026-12-02T07:13:59+00:00",
- "generatedAt": "2026-12-02T17:46:38+00:00",
+ "since": "2026-12-02T17:46:38+00:00",
+ "generatedAt": "2026-12-03T12:02:09+00:00",
  "nodeChanges": [
   {
-   "id": "hyspread",
-   "name": "美国高收益债信用利差",
-   "from": "EXTREME",
-   "to": "ELEVATED"
+   "id": "vvix",
+   "name": "VVIX",
+   "from": "NORMAL",
+   "to": "EXTREME"
   },
   {
-   "id": "cdxhy",
-   "name": "CDX HY",
-   "from": "EXTREME",
-   "to": "ELEVATED"
-  },
-  {
-   "id": "bdi",
-   "name": "波罗的海干散货指数",
+   "id": "us10y",
+   "name": "美国10年期国债收益率",
    "from": "ELEVATED",
    "to": "EXTREME"
   },
   {
-   "id": "aluminum",
-   "name": "铝(沪铝主力)",
+   "id": "fedpath",
+   "name": "美联储政策利率预期(1Y远期)",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "gold",
+   "name": "黄金",
    "from": "EXTREME",
    "to": "ELEVATED"
   },
   {
-   "id": "usfci",
-   "name": "美国金融条件指数",
-   "from": "NORMAL",
+   "id": "us2y",
+   "name": "美国2年期国债收益率",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "usdjpy",
+   "name": "美元兑日元",
+   "from": "EXTREME",
    "to": "ELEVATED"
   },
   {
-   "id": "igspread",
-   "name": "美国投资级信用利差",
+   "id": "copper",
+   "name": "铜(LME)",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "eurusd",
+   "name": "欧元兑美元",
    "from": "ELEVATED",
-   "to": "NORMAL"
+   "to": "EXTREME"
+  },
+  {
+   "id": "us5y",
+   "name": "美国5年期国债收益率",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "lmecopperinv",
+   "name": "LME铜库存",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "aluminum",
+   "name": "铝(沪铝主力)",
+   "from": "ELEVATED",
+   "to": "EXTREME"
   },
   {
    "id": "vix",
    "name": "VIX指数",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "riskoff",
-   "name": "Risk-off状态",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "cdxig",
-   "name": "CDX IG",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "utilities",
-   "name": "美国公用事业指数",
    "from": "NORMAL",
    "to": "ELEVATED"
+  },
+  {
+   "id": "spx",
+   "name": "标普500",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "liqcrisis",
+   "name": "全球流动性危机状态",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "comidx",
+   "name": "南华商品指数",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "us3m",
+   "name": "美国3个月国库券收益率",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "silver",
+   "name": "白银",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "cta",
+   "name": "CTA趋势仓位代理",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "gammaproxy",
+   "name": "期权做市商Gamma代理",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "hsi",
+   "name": "恒生指数",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "debtceiling",
+   "name": "债务上限博弈风险",
+   "from": "ELEVATED",
+   "to": "NORMAL"
   }
  ],
  "pathChanges": [
-  "路径E · 流动性冲击: ACTIVE → INACTIVE"
+  "路径A · 美国政策转鹰: INACTIVE → ACTIVE"
  ],
  "divAdded": [],
  "divRemoved": []
