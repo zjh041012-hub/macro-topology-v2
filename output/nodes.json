@@ -1560,7 +1560,7 @@
   "change1d": 0.0,
   "change5d": -2.3,
   "change20d": 1.0,
-  "change60d": -6.4,
+  "change60d": -6.3,
   "percentile": 65,
   "id": "termprem",
   "name": "美债10Y期限溢价",
@@ -1807,11 +1807,11 @@
    },
    {
     "date": "12-03",
-    "value": 0.65
+    "value": 0.651
    },
    {
     "date": "12-04",
-    "value": 0.65
+    "value": 0.651
    }
   ]
  },
@@ -2419,12 +2419,12 @@
   "quality": "stale"
  },
  {
-  "value": 3.99,
+  "value": 3.93,
   "change1d": 0.0,
-  "change5d": 1.0,
-  "change20d": 10.0,
-  "change60d": 37.0,
-  "percentile": 36,
+  "change5d": -5.0,
+  "change20d": 4.0,
+  "change60d": 31.0,
+  "percentile": 33,
   "id": "sofr",
   "name": "SOFR",
   "category": "rates",
@@ -2669,11 +2669,11 @@
    },
    {
     "date": "12-03",
-    "value": 3.99
+    "value": 3.93
    },
    {
     "date": "12-04",
-    "value": 3.99
+    "value": 3.93
    }
   ]
  },
@@ -3196,12 +3196,12 @@
   ]
  },
  {
-  "value": 105.27,
-  "change1d": 0.22,
-  "change5d": 1.22,
-  "change20d": 2.91,
-  "change60d": 6.21,
-  "percentile": 85,
+  "value": 104.93,
+  "change1d": -0.11,
+  "change5d": 0.88,
+  "change20d": 2.57,
+  "change60d": 5.86,
+  "percentile": 82,
   "id": "dxy",
   "name": "美元指数",
   "category": "fx",
@@ -3451,16 +3451,16 @@
    },
    {
     "date": "12-04",
-    "value": 105.274
+    "value": 104.929
    }
   ]
  },
  {
-  "value": 6.66,
-  "change1d": -0.03,
-  "change5d": -0.08,
-  "change20d": -0.44,
-  "change60d": -0.71,
+  "value": 6.65,
+  "change1d": -0.1,
+  "change5d": -0.15,
+  "change20d": -0.51,
+  "change60d": -0.78,
   "percentile": 0,
   "id": "usdcny",
   "name": "美元兑人民币",
@@ -3710,24 +3710,24 @@
    },
    {
     "date": "12-04",
-    "value": 6.658
+    "value": 6.654
    }
   ]
  },
  {
   "value": 1.08,
-  "change1d": -0.43,
-  "change5d": -1.59,
-  "change20d": -3.83,
-  "change60d": -6.99,
-  "percentile": 20,
+  "change1d": -0.11,
+  "change5d": -1.28,
+  "change20d": -3.53,
+  "change60d": -6.7,
+  "percentile": 24,
   "id": "eurusd",
   "name": "欧元兑美元",
   "category": "fx",
   "priority": "P2",
   "unit": "",
   "description": "欧元被动走强,反映美元端压力。",
-  "status": "EXTREME",
+  "status": "ELEVATED",
   "stale": false,
   "quality": "live",
   "history": [
@@ -3969,16 +3969,16 @@
    },
    {
     "date": "12-04",
-    "value": 1.08
+    "value": 1.083
    }
   ]
  },
  {
-  "value": 161.08,
-  "change1d": 0.31,
-  "change5d": 1.13,
-  "change20d": 2.27,
-  "change60d": 4.27,
+  "value": 160.65,
+  "change1d": 0.05,
+  "change5d": 0.86,
+  "change20d": 2.0,
+  "change60d": 4.0,
   "percentile": 95,
   "id": "usdjpy",
   "name": "美元兑日元",
@@ -4228,12 +4228,12 @@
    },
    {
     "date": "12-04",
-    "value": 161.076
+    "value": 160.654
    }
   ]
  },
  {
-  "value": 6.66,
+  "value": 6.67,
   "change1d": 0.0,
   "change5d": 0.0,
   "change20d": 0.0,
@@ -4246,16 +4246,22 @@
   "unit": "",
   "description": "离岸价差稳定,无明显贬值预期。",
   "status": "EXTREME",
-  "stale": true,
-  "quality": "stale"
+  "stale": false,
+  "quality": "live",
+  "history": [
+   {
+    "date": "12-04",
+    "value": 6.665
+   }
+  ]
  },
  {
-  "value": 1.29,
-  "change1d": -0.66,
-  "change5d": -1.34,
-  "change20d": -3.9,
-  "change60d": -4.28,
-  "percentile": 33,
+  "value": 1.3,
+  "change1d": -0.19,
+  "change5d": -0.88,
+  "change20d": -3.45,
+  "change60d": -3.83,
+  "percentile": 37,
   "id": "gbpusd",
   "name": "英镑兑美元",
   "category": "fx",
@@ -4504,17 +4510,17 @@
    },
    {
     "date": "12-04",
-    "value": 1.293
+    "value": 1.299
    }
   ]
  },
  {
   "value": 0.66,
-  "change1d": -1.1,
-  "change5d": -1.11,
-  "change20d": -5.32,
-  "change60d": -8.29,
-  "percentile": 40,
+  "change1d": -0.78,
+  "change5d": -0.78,
+  "change20d": -5.01,
+  "change60d": -7.99,
+  "percentile": 45,
   "id": "audusd",
   "name": "澳元兑美元",
   "category": "fx",
@@ -4763,7 +4769,7 @@
    },
    {
     "date": "12-04",
-    "value": 0.656
+    "value": 0.658
    }
   ]
  },
@@ -5838,19 +5844,19 @@
   ]
  },
  {
-  "value": 663.57,
-  "change1d": -0.0,
-  "change5d": 1.09,
-  "change20d": -5.04,
-  "change60d": -11.77,
-  "percentile": 79,
+  "value": 653.85,
+  "change1d": -1.46,
+  "change5d": -0.39,
+  "change20d": -6.43,
+  "change60d": -13.06,
+  "percentile": 77,
   "id": "crb",
   "name": "CRB商品指数",
   "category": "inflation",
   "priority": "P2",
   "unit": "idx",
   "description": "商品综合指数温和走强。",
-  "status": "NORMAL",
+  "status": "ELEVATED",
   "stale": false,
   "quality": "live",
   "history": [
@@ -6092,7 +6098,7 @@
    },
    {
     "date": "12-04",
-    "value": 663.566
+    "value": 653.852
    }
   ]
  },
@@ -6441,261 +6447,261 @@
   "quality": "stale"
  },
  {
-  "value": 165.0,
+  "value": 144.0,
   "change1d": 0.0,
   "change5d": 0.0,
   "change20d": 0.0,
-  "change60d": 105.0,
-  "percentile": 93,
+  "change60d": 141.0,
+  "percentile": 81,
   "id": "nfp",
   "name": "美国非农新增就业",
   "category": "growth",
   "priority": "P2",
   "unit": "k",
   "description": "就业温和降温,未触发衰退信号。",
-  "status": "ELEVATED",
+  "status": "NORMAL",
   "stale": false,
   "quality": "live",
   "history": [
    {
     "date": "09-14",
-    "value": 60.0
+    "value": 3.0
    },
    {
     "date": "09-15",
-    "value": 60.0
+    "value": 3.0
    },
    {
     "date": "09-16",
-    "value": 60.0
+    "value": 3.0
    },
    {
     "date": "09-17",
-    "value": 60.0
+    "value": 3.0
    },
    {
     "date": "09-18",
-    "value": 60.0
+    "value": 3.0
    },
    {
     "date": "09-21",
-    "value": 60.0
+    "value": 3.0
    },
    {
     "date": "09-22",
-    "value": 60.0
+    "value": 3.0
    },
    {
     "date": "09-23",
-    "value": 60.0
+    "value": 3.0
    },
    {
     "date": "09-24",
-    "value": 60.0
+    "value": 3.0
    },
    {
     "date": "09-25",
-    "value": 60.0
+    "value": 3.0
    },
    {
     "date": "09-28",
-    "value": 60.0
+    "value": 3.0
    },
    {
     "date": "09-29",
-    "value": 60.0
+    "value": 3.0
    },
    {
     "date": "09-30",
-    "value": 60.0
+    "value": 3.0
    },
    {
     "date": "10-01",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-02",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-05",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-06",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-07",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-08",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-09",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-12",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-13",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-14",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-15",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-16",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-19",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-20",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-21",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-22",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-23",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-26",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-27",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-28",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-29",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "10-30",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-02",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-03",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-04",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-05",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-06",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-09",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-10",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-11",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-12",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-13",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-16",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-17",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-18",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-19",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-20",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-23",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-24",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-25",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-26",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-27",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "11-30",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "12-01",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "12-02",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "12-03",
-    "value": 165.0
+    "value": 144.0
    },
    {
     "date": "12-04",
-    "value": 165.0
+    "value": 144.0
    }
   ]
  },
@@ -6993,12 +6999,12 @@
   "quality": "stale"
  },
  {
-  "value": -1.01,
+  "value": -0.93,
   "change1d": 0.0,
-  "change5d": -0.3,
-  "change20d": -1.01,
-  "change60d": -1.21,
-  "percentile": 29,
+  "change5d": -0.28,
+  "change20d": -0.93,
+  "change60d": -1.12,
+  "percentile": 31,
   "id": "inddemand",
   "name": "工业品需求(合成指标)",
   "category": "growth",
@@ -7855,12 +7861,12 @@
   "quality": "manual"
  },
  {
-  "value": 0.64,
+  "value": 0.53,
   "change1d": 0.0,
-  "change5d": 0.19,
-  "change20d": 0.64,
-  "change60d": 0.77,
-  "percentile": 62,
+  "change5d": 0.16,
+  "change20d": 0.53,
+  "change60d": 0.64,
+  "percentile": 60,
   "id": "riskappetite",
   "name": "全球风险偏好指数",
   "category": "liquidity",
@@ -8149,12 +8155,12 @@
   ]
  },
  {
-  "value": 94.0,
+  "value": 93.0,
   "change1d": 0.0,
-  "change5d": -3.0,
-  "change20d": 1.0,
-  "change60d": 14.0,
-  "percentile": 82,
+  "change5d": -4.0,
+  "change20d": 0.0,
+  "change60d": 13.0,
+  "percentile": 80,
   "id": "igspread",
   "name": "美国投资级信用利差",
   "category": "credit",
@@ -8399,21 +8405,21 @@
    },
    {
     "date": "12-03",
-    "value": 94.0
+    "value": 93.0
    },
    {
     "date": "12-04",
-    "value": 94.0
+    "value": 93.0
    }
   ]
  },
  {
-  "value": 18.38,
+  "value": 18.46,
   "change1d": 0.0,
-  "change5d": -5.43,
-  "change20d": -7.26,
-  "change60d": 2.54,
-  "percentile": 69,
+  "change5d": -5.35,
+  "change20d": -7.18,
+  "change60d": 2.62,
+  "percentile": 70,
   "id": "vix",
   "name": "VIX指数",
   "category": "credit",
@@ -8658,21 +8664,21 @@
    },
    {
     "date": "12-03",
-    "value": 18.38
+    "value": 18.46
    },
    {
     "date": "12-04",
-    "value": 18.38
+    "value": 18.46
    }
   ]
  },
  {
-  "value": 92.72,
-  "change1d": 0.0,
-  "change5d": -2.58,
-  "change20d": -0.05,
-  "change60d": 10.51,
-  "percentile": 53,
+  "value": 90.83,
+  "change1d": -1.89,
+  "change5d": -4.47,
+  "change20d": -1.94,
+  "change60d": 8.62,
+  "percentile": 48,
   "id": "move",
   "name": "MOVE利率波动率指数",
   "category": "credit",
@@ -8921,24 +8927,24 @@
    },
    {
     "date": "12-04",
-    "value": 92.72
+    "value": 90.827
    }
   ]
  },
  {
-  "value": 3668.0,
-  "change1d": -2.73,
-  "change5d": 0.78,
-  "change20d": -9.99,
-  "change60d": -16.8,
-  "percentile": 58,
+  "value": 3782.0,
+  "change1d": 0.3,
+  "change5d": 3.92,
+  "change20d": -7.18,
+  "change60d": -14.21,
+  "percentile": 60,
   "id": "gold",
   "name": "黄金",
   "category": "asset",
   "priority": "P0",
   "unit": "$/oz",
   "description": "实际利率上行背景下黄金续创新高,央行购金与法币信用对冲需求主导。",
-  "status": "EXTREME",
+  "status": "ELEVATED",
   "stale": false,
   "quality": "live",
   "invalidation": "若金价随实际利率回落而下跌,传统机会成本框架恢复;若继续同涨,确认财政/信用对冲叙事。",
@@ -9181,16 +9187,16 @@
    },
    {
     "date": "12-04",
-    "value": 3668.0
+    "value": 3782.4
    }
   ]
  },
  {
-  "value": 82.7,
-  "change1d": -1.97,
-  "change5d": -0.46,
-  "change20d": -8.95,
-  "change60d": -17.34,
+  "value": 82.77,
+  "change1d": -1.88,
+  "change5d": -0.37,
+  "change20d": -8.87,
+  "change60d": -17.27,
   "percentile": 76,
   "id": "oil",
   "name": "原油(WTI)",
@@ -9440,17 +9446,17 @@
    },
    {
     "date": "12-04",
-    "value": 82.7
+    "value": 82.77
    }
   ]
  },
  {
-  "value": 5.58,
-  "change1d": -0.75,
-  "change5d": 1.07,
-  "change20d": -10.32,
-  "change60d": -13.81,
-  "percentile": 69,
+  "value": 5.65,
+  "change1d": 0.57,
+  "change5d": 2.41,
+  "change20d": -9.13,
+  "change60d": -12.67,
+  "percentile": 71,
   "id": "copper",
   "name": "铜(LME)",
   "category": "asset",
@@ -9699,7 +9705,7 @@
    },
    {
     "date": "12-04",
-    "value": 5.576
+    "value": 5.65
    }
   ]
  },
@@ -9727,12 +9733,12 @@
   ]
  },
  {
-  "value": 27611.0,
-  "change1d": 0.0,
-  "change5d": 3.31,
-  "change20d": 2.3,
-  "change60d": -5.98,
-  "percentile": 82,
+  "value": 26910.0,
+  "change1d": -2.54,
+  "change5d": 0.69,
+  "change20d": -0.3,
+  "change60d": -8.37,
+  "percentile": 80,
   "id": "ndx",
   "name": "纳斯达克100",
   "category": "asset",
@@ -9982,17 +9988,17 @@
    },
    {
     "date": "12-04",
-    "value": 27610.99
+    "value": 26909.57
    }
   ]
  },
  {
-  "value": 7406.0,
-  "change1d": 0.0,
-  "change5d": 1.49,
-  "change20d": 0.39,
-  "change60d": -3.28,
-  "percentile": 84,
+  "value": 7298.0,
+  "change1d": -1.46,
+  "change5d": 0.0,
+  "change20d": -1.07,
+  "change60d": -4.69,
+  "percentile": 81,
   "id": "spx",
   "name": "标普500",
   "category": "asset",
@@ -10241,7 +10247,7 @@
    },
    {
     "date": "12-04",
-    "value": 7405.98
+    "value": 7297.63
    }
   ]
  },
@@ -10849,12 +10855,12 @@
   "quality": "stale"
  },
  {
-  "value": 22273.0,
-  "change1d": -1.17,
-  "change5d": -1.86,
-  "change20d": -9.02,
-  "change60d": -10.21,
-  "percentile": 40,
+  "value": 22537.0,
+  "change1d": 0.0,
+  "change5d": -0.7,
+  "change20d": -7.95,
+  "change60d": -9.15,
+  "percentile": 41,
   "id": "hsi",
   "name": "恒生指数",
   "category": "asset",
@@ -11103,17 +11109,17 @@
    },
    {
     "date": "12-04",
-    "value": 22272.52
+    "value": 22536.619
    }
   ]
  },
  {
-  "value": 60.55,
-  "change1d": 0.0,
-  "change5d": 4.22,
-  "change20d": 2.06,
-  "change60d": -10.75,
-  "percentile": 78,
+  "value": 59.06,
+  "change1d": -2.47,
+  "change5d": 1.64,
+  "change20d": -0.46,
+  "change60d": -12.95,
+  "percentile": 76,
   "id": "em",
   "name": "新兴市场股指(MSCI EM)",
   "category": "asset",
@@ -11362,17 +11368,17 @@
    },
    {
     "date": "12-04",
-    "value": 60.55
+    "value": 59.055
    }
   ]
  },
  {
-  "value": 81.07,
-  "change1d": 0.0,
-  "change5d": 2.39,
-  "change20d": -7.45,
-  "change60d": -16.51,
-  "percentile": 73,
+  "value": 82.88,
+  "change1d": 2.23,
+  "change5d": 4.67,
+  "change20d": -5.39,
+  "change60d": -14.64,
+  "percentile": 75,
   "id": "goldminers",
   "name": "黄金矿业股",
   "category": "asset",
@@ -11621,7 +11627,7 @@
    },
    {
     "date": "12-04",
-    "value": 81.07
+    "value": 82.88
    }
   ]
  },
@@ -11886,19 +11892,19 @@
   ]
  },
  {
-  "value": -1.2,
+  "value": -0.97,
   "change1d": 0.0,
-  "change5d": -0.36,
-  "change20d": -1.2,
-  "change60d": -1.44,
-  "percentile": 26,
+  "change5d": -0.29,
+  "change20d": -0.97,
+  "change60d": -1.16,
+  "percentile": 30,
   "id": "fiscalworry",
   "name": "财政信用担忧指数",
   "category": "risk",
   "priority": "P1",
   "unit": "idx",
   "description": "对美国财政可持续性的担忧升温,正在弱化『利率↑→美元↑』的传统联动。",
-  "status": "ELEVATED",
+  "status": "NORMAL",
   "stale": false,
   "quality": "derived"
  },
@@ -16597,7 +16603,7 @@
   ]
  },
  {
-  "value": 3.12,
+  "value": 3.18,
   "change1d": 0.0,
   "change5d": 0.0,
   "change20d": 0.0,
@@ -16615,243 +16621,243 @@
   "history": [
    {
     "date": "09-14",
-    "value": 3.161
+    "value": 3.215
    },
    {
     "date": "09-15",
-    "value": 3.161
+    "value": 3.215
    },
    {
     "date": "09-16",
-    "value": 3.161
+    "value": 3.215
    },
    {
     "date": "09-17",
-    "value": 3.161
+    "value": 3.215
    },
    {
     "date": "09-18",
-    "value": 3.161
+    "value": 3.215
    },
    {
     "date": "09-21",
-    "value": 3.161
+    "value": 3.215
    },
    {
     "date": "09-22",
-    "value": 3.161
+    "value": 3.215
    },
    {
     "date": "09-23",
-    "value": 3.161
+    "value": 3.215
    },
    {
     "date": "09-24",
-    "value": 3.161
+    "value": 3.215
    },
    {
     "date": "09-25",
-    "value": 3.161
+    "value": 3.215
    },
    {
     "date": "09-28",
-    "value": 3.161
+    "value": 3.215
    },
    {
     "date": "09-29",
-    "value": 3.161
+    "value": 3.215
    },
    {
     "date": "09-30",
-    "value": 3.161
+    "value": 3.215
    },
    {
     "date": "10-01",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-02",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-05",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-06",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-07",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-08",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-09",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-12",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-13",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-14",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-15",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-16",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-19",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-20",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-21",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-22",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-23",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-26",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-27",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-28",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-29",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "10-30",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-02",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-03",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-04",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-05",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-06",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-09",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-10",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-11",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-12",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-13",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-16",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-17",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-18",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-19",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-20",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-23",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-24",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-25",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-26",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-27",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "11-30",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "12-01",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "12-02",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "12-03",
-    "value": 3.121
+    "value": 3.175
    },
    {
     "date": "12-04",
-    "value": 3.121
+    "value": 3.175
    }
   ]
  },
@@ -19218,12 +19224,12 @@
   "quality": "manual"
  },
  {
-  "value": 94.0,
+  "value": 93.0,
   "change1d": 0.0,
-  "change5d": -3.0,
-  "change20d": 1.0,
-  "change60d": 14.0,
-  "percentile": 82,
+  "change5d": -4.0,
+  "change20d": 0.0,
+  "change60d": 13.0,
+  "percentile": 80,
   "id": "cdxig",
   "name": "CDX IG",
   "category": "credit",
@@ -19468,11 +19474,11 @@
    },
    {
     "date": "12-03",
-    "value": 94.0
+    "value": 93.0
    },
    {
     "date": "12-04",
-    "value": 94.0
+    "value": 93.0
    }
   ]
  },
@@ -19736,12 +19742,12 @@
   ]
  },
  {
-  "value": 88.18,
-  "change1d": 0.0,
-  "change5d": -19.66,
-  "change20d": -33.76,
-  "change60d": -3.1,
-  "percentile": 23,
+  "value": 98.77,
+  "change1d": 10.59,
+  "change5d": -9.07,
+  "change20d": -23.17,
+  "change60d": 7.49,
+  "percentile": 61,
   "id": "vvix",
   "name": "VVIX",
   "category": "credit",
@@ -19990,7 +19996,7 @@
    },
    {
     "date": "12-04",
-    "value": 88.18
+    "value": 98.77
    }
   ]
  },
@@ -20046,11 +20052,11 @@
   "quality": "stale"
  },
  {
-  "value": 90.82,
-  "change1d": -2.28,
-  "change5d": -4.84,
-  "change20d": -7.63,
-  "change60d": -13.18,
+  "value": 91.38,
+  "change1d": -1.68,
+  "change5d": -4.25,
+  "change20d": -7.06,
+  "change60d": -12.65,
   "percentile": 81,
   "id": "brent",
   "name": "Brent原油",
@@ -20300,17 +20306,17 @@
    },
    {
     "date": "12-04",
-    "value": 90.82
+    "value": 91.38
    }
   ]
  },
  {
-  "value": 3.66,
-  "change1d": 0.05,
-  "change5d": 4.87,
-  "change20d": 22.11,
-  "change60d": 29.32,
-  "percentile": 84,
+  "value": 3.58,
+  "change1d": -2.3,
+  "change5d": 2.41,
+  "change20d": 19.25,
+  "change60d": 26.28,
+  "percentile": 81,
   "id": "natgas",
   "name": "美国天然气",
   "category": "asset",
@@ -20559,24 +20565,24 @@
    },
    {
     "date": "12-04",
-    "value": 3.661
+    "value": 3.575
    }
   ]
  },
  {
-  "value": 43.54,
-  "change1d": -5.18,
-  "change5d": 0.88,
-  "change20d": -15.94,
-  "change60d": -32.54,
-  "percentile": 60,
+  "value": 46.21,
+  "change1d": 0.61,
+  "change5d": 7.04,
+  "change20d": -10.81,
+  "change60d": -28.42,
+  "percentile": 61,
   "id": "silver",
   "name": "白银",
   "category": "asset",
   "priority": "P2",
   "unit": "$/oz",
   "description": "跟随黄金上行,贵金属对冲需求外溢。",
-  "status": "ELEVATED",
+  "status": "NORMAL",
   "stale": false,
   "quality": "live",
   "history": [
@@ -20818,7 +20824,7 @@
    },
    {
     "date": "12-04",
-    "value": 43.545
+    "value": 46.205
    }
   ]
  },
@@ -22012,12 +22018,12 @@
   "quality": "manual"
  },
  {
-  "value": -0.82,
+  "value": -1.03,
   "change1d": 0.0,
-  "change5d": -0.25,
-  "change20d": -0.82,
-  "change60d": -0.98,
-  "percentile": 33,
+  "change5d": -0.31,
+  "change20d": -1.03,
+  "change60d": -1.24,
+  "percentile": 29,
   "id": "cta",
   "name": "CTA趋势仓位代理",
   "category": "liquidity",
@@ -22029,12 +22035,12 @@
   "quality": "derived"
  },
  {
-  "value": 1.3,
+  "value": 1.28,
   "change1d": 0.0,
-  "change5d": 0.39,
-  "change20d": 1.3,
-  "change60d": 1.56,
-  "percentile": 76,
+  "change5d": 0.38,
+  "change20d": 1.28,
+  "change60d": 1.54,
+  "percentile": 75,
   "id": "gammaproxy",
   "name": "期权做市商Gamma代理",
   "category": "liquidity",
@@ -22080,11 +22086,11 @@
   "quality": "manual"
  },
  {
-  "value": 2779.0,
-  "change1d": 0.0,
-  "change5d": 1.03,
-  "change20d": 0.89,
-  "change60d": -4.31,
+  "value": 2778.0,
+  "change1d": -0.03,
+  "change5d": 1.01,
+  "change20d": 0.87,
+  "change60d": -4.34,
   "percentile": 82,
   "id": "rut",
   "name": "罗素2000",
@@ -22334,17 +22340,17 @@
    },
    {
     "date": "12-04",
-    "value": 2778.7
+    "value": 2777.993
    }
   ]
  },
  {
-  "value": 10002.0,
-  "change1d": 0.0,
-  "change5d": 8.88,
-  "change20d": 6.52,
-  "change60d": -15.41,
-  "percentile": 81,
+  "value": 9443.0,
+  "change1d": -5.59,
+  "change5d": 2.79,
+  "change20d": 0.56,
+  "change60d": -20.14,
+  "percentile": 79,
   "id": "sox",
   "name": "美国半导体指数(SOX)",
   "category": "asset",
@@ -22593,17 +22599,17 @@
    },
    {
     "date": "12-04",
-    "value": 10002.29
+    "value": 9442.874
    }
   ]
  },
  {
-  "value": 79.87,
-  "change1d": 0.0,
-  "change5d": -1.72,
-  "change20d": -2.5,
-  "change60d": -0.42,
-  "percentile": 8,
+  "value": 80.54,
+  "change1d": 0.83,
+  "change5d": -0.9,
+  "change20d": -1.69,
+  "change60d": 0.41,
+  "percentile": 13,
   "id": "tlt",
   "name": "美国长期国债指数(TLT)",
   "category": "asset",
@@ -22852,17 +22858,17 @@
    },
    {
     "date": "12-04",
-    "value": 79.87
+    "value": 80.535
    }
   ]
  },
  {
-  "value": 44.65,
-  "change1d": 0.0,
-  "change5d": 2.1,
-  "change20d": 3.52,
-  "change60d": 6.11,
-  "percentile": 89,
+  "value": 44.47,
+  "change1d": -0.41,
+  "change5d": 1.68,
+  "change20d": 3.1,
+  "change60d": 5.67,
+  "percentile": 87,
   "id": "utilities",
   "name": "美国公用事业指数",
   "category": "asset",
@@ -23111,17 +23117,17 @@
    },
    {
     "date": "12-04",
-    "value": 44.65
+    "value": 44.465
    }
   ]
  },
  {
-  "value": 95.72,
-  "change1d": 0.0,
-  "change5d": -0.54,
-  "change20d": -0.01,
-  "change60d": 1.85,
-  "percentile": 92,
+  "value": 96.4,
+  "change1d": 0.71,
+  "change5d": 0.17,
+  "change20d": 0.7,
+  "change60d": 2.57,
+  "percentile": 94,
   "id": "reits",
   "name": "美国房地产REITs",
   "category": "asset",
@@ -23370,7 +23376,7 @@
    },
    {
     "date": "12-04",
-    "value": 95.72
+    "value": 96.4
    }
   ]
  },
@@ -23528,12 +23534,12 @@
   "quality": "derived"
  },
  {
-  "value": 0.92,
+  "value": 0.82,
   "change1d": 0.0,
-  "change5d": 0.28,
-  "change20d": 0.92,
-  "change60d": 1.1,
-  "percentile": 68,
+  "change5d": 0.25,
+  "change20d": 0.82,
+  "change60d": 0.98,
+  "percentile": 66,
   "id": "liqcrisis",
   "name": "全球流动性危机状态",
   "category": "risk",
@@ -23546,12 +23552,12 @@
   "invalidation": "若FRA-OIS、交叉货币基差与HY利差同步异动,该状态节点升级并覆盖其他路径。"
  },
  {
-  "value": -1.26,
+  "value": -1.2,
   "change1d": 0.0,
-  "change5d": -0.38,
-  "change20d": -1.26,
-  "change60d": -1.51,
-  "percentile": 24,
+  "change5d": -0.36,
+  "change20d": -1.2,
+  "change60d": -1.44,
+  "percentile": 26,
   "id": "reflation",
   "name": "再通胀状态",
   "category": "risk",
@@ -23597,12 +23603,12 @@
   "quality": "derived"
  },
  {
-  "value": -0.53,
+  "value": -0.32,
   "change1d": 0.0,
-  "change5d": -0.16,
-  "change20d": -0.53,
-  "change60d": -0.64,
-  "percentile": 39,
+  "change5d": -0.1,
+  "change20d": -0.32,
+  "change60d": -0.38,
+  "percentile": 43,
   "id": "riskoff",
   "name": "Risk-off状态",
   "category": "risk",
