@@ -1,39 +1,71 @@
 {
- "since": "2026-12-03T12:02:09+00:00",
- "generatedAt": "2026-12-03T21:46:01+00:00",
+ "since": "2026-12-03T21:46:01+00:00",
+ "generatedAt": "2026-12-04T11:14:39+00:00",
  "nodeChanges": [
-  {
-   "id": "tga",
-   "name": "美国财政部TGA账户",
-   "from": "NORMAL",
-   "to": "EXTREME"
-  },
   {
    "id": "dxy",
    "name": "美元指数",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "gold",
+   "name": "黄金",
    "from": "ELEVATED",
    "to": "EXTREME"
   },
   {
-   "id": "usdjpy",
-   "name": "美元兑日元",
+   "id": "us10ybe",
+   "name": "美国10年期盈亏平衡通胀",
    "from": "ELEVATED",
    "to": "EXTREME"
   },
   {
-   "id": "reserves",
-   "name": "美国银行准备金",
+   "id": "infl5y5y",
+   "name": "美国5y5y通胀互换",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "vvix",
+   "name": "VVIX",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "reflation",
+   "name": "再通胀状态",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "comidx",
+   "name": "南华商品指数",
    "from": "NORMAL",
    "to": "ELEVATED"
   },
   {
    "id": "natgas",
    "name": "美国天然气",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "silver",
+   "name": "白银",
    "from": "NORMAL",
    "to": "ELEVATED"
+  },
+  {
+   "id": "rrp",
+   "name": "美联储隔夜逆回购(RRP)",
+   "from": "ELEVATED",
+   "to": "NORMAL"
   }
  ],
- "pathChanges": [],
+ "pathChanges": [
+  "路径A · 美国政策转鹰: ACTIVE → PARTIAL"
+ ],
  "divAdded": [],
  "divRemoved": []
 }
