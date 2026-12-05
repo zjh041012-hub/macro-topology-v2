@@ -1,42 +1,30 @@
 {
- "since": "2026-12-04T11:14:39+00:00",
- "generatedAt": "2026-12-04T18:20:08+00:00",
+ "since": "2026-12-04T18:20:08+00:00",
+ "generatedAt": "2026-12-05T03:48:50+00:00",
  "nodeChanges": [
-  {
-   "id": "gold",
-   "name": "黄金",
-   "from": "EXTREME",
-   "to": "ELEVATED"
-  },
   {
    "id": "eurusd",
    "name": "欧元兑美元",
-   "from": "EXTREME",
-   "to": "ELEVATED"
+   "from": "ELEVATED",
+   "to": "EXTREME"
   },
   {
-   "id": "fiscalworry",
-   "name": "财政信用担忧指数",
+   "id": "reits",
+   "name": "美国房地产REITs",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "vvix",
+   "name": "VVIX",
    "from": "ELEVATED",
    "to": "NORMAL"
   },
   {
-   "id": "crb",
-   "name": "CRB商品指数",
+   "id": "rrp",
+   "name": "美联储隔夜逆回购(RRP)",
    "from": "NORMAL",
    "to": "ELEVATED"
-  },
-  {
-   "id": "nfp",
-   "name": "美国非农新增就业",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "silver",
-   "name": "白银",
-   "from": "ELEVATED",
-   "to": "NORMAL"
   }
  ],
  "pathChanges": [],
