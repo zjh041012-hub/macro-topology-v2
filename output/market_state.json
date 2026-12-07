@@ -118,13 +118,13 @@
   }
  },
  "topMover": {
-  "nodeId": "fedpath",
-  "text": "美联储政策利率预期(1Y远期) +10bp/5D · 81分位"
+  "nodeId": "copper",
+  "text": "铜(LME) +2.1%/5D · 69分位"
  },
  "dominantPathId": "p_std_a",
  "divergenceCount": 0,
- "highRiskCount": 13,
+ "highRiskCount": 12,
  "regime": "EXTREME",
- "regimeNote": "自动识别: 0条背离, 13个高风险节点。",
- "updatedAt": "2026-12-05T03:48:50+00:00"
+ "regimeNote": "自动识别: 0条背离, 12个高风险节点。",
+ "updatedAt": "2026-12-07T23:14:37+00:00"
 }
