@@ -1,28 +1,5 @@
 [
  {
-  "id": "p_std_a",
-  "name": "路径A · 美国政策转鹰",
-  "title": "路径A · 美国政策转鹰",
-  "nodeIds": [
-   "uscpi",
-   "cutsexp",
-   "us2y",
-   "us10y",
-   "us10yreal",
-   "dxy"
-  ],
-  "edgeIds": [
-   "e_cpi_cuts",
-   "e_cuts_2y",
-   "e_2y_10y",
-   "e_10y_real",
-   "e_real_dxy"
-  ],
-  "status": "PARTIAL",
-  "consistency": 0.4,
-  "note": "实时评估: 2/5 条边动量一致 (uscpi→cutsexp×, cutsexp→us2y✓, us2y→us10y×, us10y→us10yreal×, us10yreal→dxy✓)。"
- },
- {
   "id": "p_std_e",
   "name": "路径E · 流动性冲击",
   "title": "路径E · 流动性冲击",
@@ -63,6 +40,29 @@
   "note": "实时评估: 1/4 条边动量一致 (tsf→creditimpulse×, creditimpulse→cnpminew×, cnpminew→inddemand×, inddemand→copper✓)。"
  },
  {
+  "id": "p_std_a",
+  "name": "路径A · 美国政策转鹰",
+  "title": "路径A · 美国政策转鹰",
+  "nodeIds": [
+   "uscpi",
+   "cutsexp",
+   "us2y",
+   "us10y",
+   "us10yreal",
+   "dxy"
+  ],
+  "edgeIds": [
+   "e_cpi_cuts",
+   "e_cuts_2y",
+   "e_2y_10y",
+   "e_10y_real",
+   "e_real_dxy"
+  ],
+  "status": "INACTIVE",
+  "consistency": 0.0,
+  "note": "实时评估: 0/5 条边动量一致 (uscpi→cutsexp×, cutsexp→us2y×, us2y→us10y×, us10y→us10yreal×, us10yreal→dxy×)。"
+ },
+ {
   "id": "p_std_b",
   "name": "路径B · 财政供给与期限溢价",
   "title": "路径B · 财政供给与期限溢价",
@@ -84,8 +84,8 @@
    "e_real_ndx"
   ],
   "status": "INACTIVE",
-  "consistency": 0.17,
-  "note": "实时评估: 1/6 条边动量一致 (usdeficit→netissue×, netissue→auctiontail×, auctiontail→termprem×, termprem→us10y×, us10y→us10yreal×, us10yreal→ndx✓)。"
+  "consistency": 0.0,
+  "note": "实时评估: 0/6 条边动量一致 (usdeficit→netissue×, netissue→auctiontail×, auctiontail→termprem×, termprem→us10y×, us10y→us10yreal×, us10yreal→ndx×)。"
  },
  {
   "id": "p_std_d",
@@ -169,34 +169,6 @@
  },
  {
   "id": "p_auto_1",
-  "title": "美国10年期实际利率 → 纳斯达克100 → 标普500",
-  "nodeIds": [
-   "us10yreal",
-   "ndx",
-   "spx"
-  ],
-  "edgeIds": [
-   "e_real_ndx",
-   "e_ndx_spx"
-  ],
-  "note": "由规则引擎根据20日动量一致性自动识别的激活传导链。"
- },
- {
-  "id": "p_auto_2",
-  "title": "美国10年期实际利率 → 黄金 → 黄金矿业股",
-  "nodeIds": [
-   "us10yreal",
-   "gold",
-   "goldminers"
-  ],
-  "edgeIds": [
-   "e_real_gold",
-   "e_gold_miners"
-  ],
-  "note": "由规则引擎根据20日动量一致性自动识别的激活传导链。"
- },
- {
-  "id": "p_auto_3",
   "title": "美元指数 → 欧元兑美元",
   "nodeIds": [
    "dxy",
@@ -204,6 +176,30 @@
   ],
   "edgeIds": [
    "e_dxy_eur"
+  ],
+  "note": "由规则引擎根据20日动量一致性自动识别的激活传导链。"
+ },
+ {
+  "id": "p_auto_2",
+  "title": "纳斯达克100 → 标普500",
+  "nodeIds": [
+   "ndx",
+   "spx"
+  ],
+  "edgeIds": [
+   "e_ndx_spx"
+  ],
+  "note": "由规则引擎根据20日动量一致性自动识别的激活传导链。"
+ },
+ {
+  "id": "p_auto_3",
+  "title": "黄金 → 白银",
+  "nodeIds": [
+   "gold",
+   "silver"
+  ],
+  "edgeIds": [
+   "e_gold_silver"
   ],
   "note": "由规则引擎根据20日动量一致性自动识别的激活传导链。"
  }
