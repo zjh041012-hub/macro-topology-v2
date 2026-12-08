@@ -1,82 +1,41 @@
 {
- "since": "2026-12-07T23:14:37+00:00",
- "generatedAt": "2026-12-08T07:53:23+00:00",
+ "since": "2026-12-08T07:53:23+00:00",
+ "generatedAt": "2026-12-08T21:35:20+00:00",
  "nodeChanges": [
   {
-   "id": "copper",
-   "name": "铜(LME)",
-   "from": "EXTREME",
-   "to": "ELEVATED"
-  },
-  {
-   "id": "lmecopperinv",
-   "name": "LME铜库存",
+   "id": "usdjpy",
+   "name": "美元兑日元",
    "from": "ELEVATED",
    "to": "EXTREME"
   },
   {
-   "id": "gbpusd",
-   "name": "英镑兑美元",
-   "from": "ELEVATED",
-   "to": "EXTREME"
-  },
-  {
-   "id": "audusd",
-   "name": "澳元兑美元",
-   "from": "ELEVATED",
-   "to": "EXTREME"
-  },
-  {
-   "id": "fedpath",
-   "name": "美联储政策利率预期(1Y远期)",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "ndx",
-   "name": "纳斯达克100",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "fiscalworry",
-   "name": "财政信用担忧指数",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "reflation",
-   "name": "再通胀状态",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "silver",
-   "name": "白银",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "em",
-   "name": "新兴市场股指(MSCI EM)",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "goldminers",
-   "name": "黄金矿业股",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "debtceiling",
-   "name": "债务上限博弈风险",
+   "id": "igspread",
+   "name": "美国投资级信用利差",
    "from": "NORMAL",
    "to": "ELEVATED"
+  },
+  {
+   "id": "liqcrisis",
+   "name": "全球流动性危机状态",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "cdxig",
+   "name": "CDX IG",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "utilities",
+   "name": "美国公用事业指数",
+   "from": "ELEVATED",
+   "to": "NORMAL"
   }
  ],
  "pathChanges": [
-  "路径A · 美国政策转鹰: PARTIAL → INACTIVE"
+  "路径E · 流动性冲击: INACTIVE → ACTIVE",
+  "路径D · 全球流动性改善 (反向: 流动性收紧): INACTIVE → PARTIAL"
  ],
  "divAdded": [],
  "divRemoved": []
