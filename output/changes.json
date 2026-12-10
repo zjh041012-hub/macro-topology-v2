@@ -1,107 +1,28 @@
 {
- "since": "2026-12-09T07:02:05+00:00",
- "generatedAt": "2026-12-10T00:21:39+00:00",
+ "since": "2026-12-10T00:21:39+00:00",
+ "generatedAt": "2026-12-10T10:41:53+00:00",
  "nodeChanges": [
   {
-   "id": "lmecopperinv",
-   "name": "LME铜库存",
-   "from": "EXTREME",
-   "to": "NORMAL"
-  },
-  {
-   "id": "us2y",
-   "name": "美国2年期国债收益率",
+   "id": "rebar",
+   "name": "螺纹钢",
    "from": "ELEVATED",
    "to": "EXTREME"
   },
   {
-   "id": "infl5y5y",
-   "name": "美国5y5y通胀互换",
-   "from": "ELEVATED",
-   "to": "EXTREME"
-  },
-  {
-   "id": "gold",
-   "name": "黄金",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "usfci",
-   "name": "美国金融条件指数",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "igspread",
-   "name": "美国投资级信用利差",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "riskoff",
-   "name": "Risk-off状态",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "eurusd",
-   "name": "欧元兑美元",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "crb",
-   "name": "CRB商品指数",
+   "id": "reflation",
+   "name": "再通胀状态",
    "from": "NORMAL",
    "to": "ELEVATED"
   },
   {
-   "id": "cdxig",
-   "name": "CDX IG",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "silver",
-   "name": "白银",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "tlt",
-   "name": "美国长期国债指数(TLT)",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "gbpusd",
-   "name": "英镑兑美元",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
    "id": "hsi",
    "name": "恒生指数",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "em",
-   "name": "新兴市场股指(MSCI EM)",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "debtceiling",
-   "name": "债务上限博弈风险",
-   "from": "ELEVATED",
-   "to": "NORMAL"
+   "from": "NORMAL",
+   "to": "ELEVATED"
   }
  ],
  "pathChanges": [
-  "路径E · 流动性冲击: ACTIVE → INACTIVE",
-  "路径D · 全球流动性改善: PARTIAL → INACTIVE"
+  "路径E · 流动性冲击: INACTIVE → ACTIVE"
  ],
  "divAdded": [],
  "divRemoved": []
