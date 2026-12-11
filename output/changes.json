@@ -1,29 +1,151 @@
 {
- "since": "2026-12-10T00:21:39+00:00",
- "generatedAt": "2026-12-10T10:41:53+00:00",
+ "since": "2026-12-10T10:41:53+00:00",
+ "generatedAt": "2026-12-11T02:52:51+00:00",
  "nodeChanges": [
   {
-   "id": "rebar",
-   "name": "螺纹钢",
+   "id": "tga",
+   "name": "美国财政部TGA账户",
+   "from": "EXTREME",
+   "to": "NORMAL"
+  },
+  {
+   "id": "dxy",
+   "name": "美元指数",
+   "from": "NORMAL",
+   "to": "DIVERGENCE"
+  },
+  {
+   "id": "us2y",
+   "name": "美国2年期国债收益率",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "spx",
+   "name": "标普500",
    "from": "ELEVATED",
    "to": "EXTREME"
   },
   {
-   "id": "reflation",
-   "name": "再通胀状态",
+   "id": "us30y",
+   "name": "美国30年期国债收益率",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "infl5y5y",
+   "name": "美国5y5y通胀互换",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "us5y",
+   "name": "美国5年期国债收益率",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "mmf",
+   "name": "美国货币市场基金规模",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "audusd",
+   "name": "澳元兑美元",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "us20y",
+   "name": "美国20年期国债收益率",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "us10y",
+   "name": "美国10年期国债收益率",
+   "from": "EXTREME",
+   "to": "DIVERGENCE"
+  },
+  {
+   "id": "gold",
+   "name": "黄金",
    "from": "NORMAL",
    "to": "ELEVATED"
   },
   {
-   "id": "hsi",
-   "name": "恒生指数",
+   "id": "vix",
+   "name": "VIX指数",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "reserves",
+   "name": "美国银行准备金",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "liqcrisis",
+   "name": "全球流动性危机状态",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "t2s10s",
+   "name": "美债2s10s利差",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "eurusd",
+   "name": "欧元兑美元",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "vvix",
+   "name": "VVIX",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "natgas",
+   "name": "美国天然气",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "silver",
+   "name": "白银",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "gbpusd",
+   "name": "英镑兑美元",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "em",
+   "name": "新兴市场股指(MSCI EM)",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "goldetf",
+   "name": "黄金ETF(518880)",
    "from": "NORMAL",
    "to": "ELEVATED"
   }
  ],
  "pathChanges": [
-  "路径E · 流动性冲击: INACTIVE → ACTIVE"
+  "路径F · 全球再通胀 (反向: 通缩交易): INACTIVE → PARTIAL"
  ],
- "divAdded": [],
+ "divAdded": [
+  "美债收益率上行 vs 美元走弱(对抗型)"
+ ],
  "divRemoved": []
 }
