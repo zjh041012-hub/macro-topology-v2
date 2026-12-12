@@ -1,71 +1,137 @@
 {
- "since": "2026-12-11T02:52:51+00:00",
- "generatedAt": "2026-12-11T11:45:40+00:00",
+ "since": "2026-12-11T11:45:40+00:00",
+ "generatedAt": "2026-12-12T02:47:56+00:00",
  "nodeChanges": [
+  {
+   "id": "fedfunds",
+   "name": "美联储政策利率",
+   "from": "NORMAL",
+   "to": "EXTREME"
+  },
+  {
+   "id": "vix",
+   "name": "VIX指数",
+   "from": "NORMAL",
+   "to": "EXTREME"
+  },
+  {
+   "id": "sofr",
+   "name": "SOFR",
+   "from": "NORMAL",
+   "to": "EXTREME"
+  },
   {
    "id": "dxy",
    "name": "美元指数",
-   "from": "DIVERGENCE",
-   "to": "NORMAL"
+   "from": "NORMAL",
+   "to": "DIVERGENCE"
   },
   {
-   "id": "audusd",
-   "name": "澳元兑美元",
+   "id": "cutsexp",
+   "name": "市场隐含未来12个月降息次数",
    "from": "EXTREME",
    "to": "ELEVATED"
   },
   {
+   "id": "infl5y5y",
+   "name": "美国5y5y通胀互换",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "audusd",
+   "name": "澳元兑美元",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
    "id": "us10y",
    "name": "美国10年期国债收益率",
-   "from": "DIVERGENCE",
+   "from": "ELEVATED",
+   "to": "DIVERGENCE"
+  },
+  {
+   "id": "riskappetite",
+   "name": "全球风险偏好指数",
+   "from": "NORMAL",
    "to": "ELEVATED"
   },
   {
-   "id": "gold",
-   "name": "黄金",
+   "id": "igspread",
+   "name": "美国投资级信用利差",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "oil",
+   "name": "原油(WTI)",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "sox",
+   "name": "美国半导体指数(SOX)",
    "from": "ELEVATED",
    "to": "NORMAL"
   },
   {
    "id": "liqcrisis",
    "name": "全球流动性危机状态",
-   "from": "ELEVATED",
-   "to": "NORMAL"
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "riskoff",
+   "name": "Risk-off状态",
+   "from": "NORMAL",
+   "to": "ELEVATED"
   },
   {
    "id": "eurusd",
    "name": "欧元兑美元",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "comidx",
-   "name": "南华商品指数",
    "from": "NORMAL",
    "to": "ELEVATED"
   },
   {
-   "id": "brent",
-   "name": "Brent原油",
+   "id": "cdxig",
+   "name": "CDX IG",
    "from": "NORMAL",
    "to": "ELEVATED"
   },
   {
-   "id": "silver",
-   "name": "白银",
+   "id": "vvix",
+   "name": "VVIX",
    "from": "ELEVATED",
    "to": "NORMAL"
   },
   {
-   "id": "hsi",
-   "name": "恒生指数",
-   "from": "ELEVATED",
-   "to": "NORMAL"
+   "id": "gammaproxy",
+   "name": "期权做市商Gamma代理",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "rut",
+   "name": "罗素2000",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "tlt",
+   "name": "美国长期国债指数(TLT)",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "utilities",
+   "name": "美国公用事业指数",
+   "from": "NORMAL",
+   "to": "ELEVATED"
   }
  ],
  "pathChanges": [],
- "divAdded": [],
- "divRemoved": [
+ "divAdded": [
   "美债收益率上行 vs 美元走弱(对抗型)"
- ]
+ ],
+ "divRemoved": []
 }
