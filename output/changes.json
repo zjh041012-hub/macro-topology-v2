@@ -1,10 +1,136 @@
 {
- "since": "2026-12-12T02:47:56+00:00",
- "generatedAt": "2026-12-12T12:00:32+00:00",
+ "since": "2026-12-12T12:00:32+00:00",
+ "generatedAt": "2026-12-15T06:59:21+00:00",
  "nodeChanges": [
   {
-   "id": "brent",
-   "name": "Brent原油",
+   "id": "geopolitics",
+   "name": "地缘政治风险指数",
+   "from": "NORMAL",
+   "to": "EXTREME"
+  },
+  {
+   "id": "usdcny",
+   "name": "美元兑人民币",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "vix",
+   "name": "VIX指数",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "spx",
+   "name": "标普500",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "gasoline",
+   "name": "美国汽油零售价",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "sofr",
+   "name": "SOFR",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "audusd",
+   "name": "澳元兑美元",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "termprem",
+   "name": "美债10Y期限溢价",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "ndx",
+   "name": "纳斯达克100",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "riskappetite",
+   "name": "全球风险偏好指数",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "oil",
+   "name": "原油(WTI)",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "fiscalworry",
+   "name": "财政信用担忧指数",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "usdeficit",
+   "name": "美国财政赤字(12M滚动)",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "riskoff",
+   "name": "Risk-off状态",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "retail",
+   "name": "社会消费品零售总额(同比)",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "comidx",
+   "name": "南华商品指数",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "gammaproxy",
+   "name": "期权做市商Gamma代理",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "rut",
+   "name": "罗素2000",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "em",
+   "name": "新兴市场股指(MSCI EM)",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "debtceiling",
+   "name": "债务上限博弈风险",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "power",
+   "name": "发电量(同比)",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "utilities",
+   "name": "美国公用事业指数",
    "from": "ELEVATED",
    "to": "NORMAL"
   }
