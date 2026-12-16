@@ -1,27 +1,95 @@
 {
- "since": "2026-12-15T06:59:21+00:00",
- "generatedAt": "2026-12-15T16:13:14+00:00",
+ "since": "2026-12-15T16:13:14+00:00",
+ "generatedAt": "2026-12-16T04:34:17+00:00",
  "nodeChanges": [
-  {
-   "id": "lmecopperinv",
-   "name": "LME铜库存",
-   "from": "NORMAL",
-   "to": "EXTREME"
-  },
   {
    "id": "usdcny",
    "name": "美元兑人民币",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "igspread",
+   "name": "美国投资级信用利差",
    "from": "ELEVATED",
    "to": "EXTREME"
   },
   {
-   "id": "em",
-   "name": "新兴市场股指(MSCI EM)",
+   "id": "cdxig",
+   "name": "CDX IG",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "sofr",
+   "name": "SOFR",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "audusd",
+   "name": "澳元兑美元",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "termprem",
+   "name": "美债10Y期限溢价",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "ndx",
+   "name": "纳斯达克100",
    "from": "NORMAL",
    "to": "ELEVATED"
+  },
+  {
+   "id": "copper",
+   "name": "铜(LME)",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "fiscalworry",
+   "name": "财政信用担忧指数",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "liqcrisis",
+   "name": "全球流动性危机状态",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "reflation",
+   "name": "再通胀状态",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "t2s10s",
+   "name": "美债2s10s利差",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "tlt",
+   "name": "美国长期国债指数(TLT)",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "em",
+   "name": "新兴市场股指(MSCI EM)",
+   "from": "ELEVATED",
+   "to": "NORMAL"
   }
  ],
- "pathChanges": [],
+ "pathChanges": [
+  "路径F · 全球再通胀: PARTIAL → INACTIVE"
+ ],
  "divAdded": [],
  "divRemoved": []
 }
