@@ -1,34 +1,28 @@
 {
- "since": "2026-12-16T04:34:17+00:00",
- "generatedAt": "2026-12-16T10:00:11+00:00",
+ "since": "2026-12-16T10:00:11+00:00",
+ "generatedAt": "2026-12-16T19:39:14+00:00",
  "nodeChanges": [
   {
-   "id": "lmecopperinv",
-   "name": "LME铜库存",
-   "from": "EXTREME",
-   "to": "ELEVATED"
-  },
-  {
-   "id": "ndx",
-   "name": "纳斯达克100",
+   "id": "gbpusd",
+   "name": "英镑兑美元",
    "from": "ELEVATED",
-   "to": "NORMAL"
+   "to": "EXTREME"
   },
   {
-   "id": "liqcrisis",
-   "name": "全球流动性危机状态",
-   "from": "NORMAL",
-   "to": "ELEVATED"
+   "id": "rrp",
+   "name": "美联储隔夜逆回购(RRP)",
+   "from": "ELEVATED",
+   "to": "EXTREME"
   },
   {
-   "id": "cta",
-   "name": "CTA趋势仓位代理",
+   "id": "crb",
+   "name": "CRB商品指数",
    "from": "ELEVATED",
    "to": "NORMAL"
   }
  ],
  "pathChanges": [
-  "路径F · 全球再通胀 (反向: 通缩交易): INACTIVE → PARTIAL"
+  "路径F · 全球再通胀: PARTIAL → INACTIVE"
  ],
  "divAdded": [],
  "divRemoved": []
