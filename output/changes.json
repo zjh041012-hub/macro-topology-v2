@@ -1,45 +1,29 @@
 {
- "since": "2026-12-16T19:39:14+00:00",
- "generatedAt": "2026-12-17T02:44:17+00:00",
+ "since": "2026-12-17T02:44:17+00:00",
+ "generatedAt": "2026-12-17T16:03:43+00:00",
  "nodeChanges": [
   {
-   "id": "gbpusd",
-   "name": "英镑兑美元",
-   "from": "EXTREME",
-   "to": "ELEVATED"
-  },
-  {
-   "id": "audusd",
-   "name": "澳元兑美元",
-   "from": "EXTREME",
-   "to": "ELEVATED"
-  },
-  {
-   "id": "us2y",
-   "name": "美国2年期国债收益率",
+   "id": "liqcrisis",
+   "name": "全球流动性危机状态",
    "from": "ELEVATED",
    "to": "NORMAL"
   },
   {
-   "id": "spx",
-   "name": "标普500",
+   "id": "natgas",
+   "name": "美国天然气",
    "from": "ELEVATED",
    "to": "NORMAL"
   },
   {
-   "id": "vvix",
-   "name": "VVIX",
-   "from": "NORMAL",
-   "to": "ELEVATED"
-  },
-  {
-   "id": "debtceiling",
-   "name": "债务上限博弈风险",
+   "id": "lmecopperinv",
+   "name": "LME铜库存",
    "from": "ELEVATED",
    "to": "NORMAL"
   }
  ],
- "pathChanges": [],
+ "pathChanges": [
+  "路径E · 流动性冲击: ACTIVE → PARTIAL"
+ ],
  "divAdded": [],
  "divRemoved": []
 }
