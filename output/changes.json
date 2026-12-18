@@ -1,29 +1,67 @@
 {
- "since": "2026-12-17T02:44:17+00:00",
- "generatedAt": "2026-12-17T16:03:43+00:00",
+ "since": "2026-12-17T16:03:43+00:00",
+ "generatedAt": "2026-12-18T01:42:04+00:00",
  "nodeChanges": [
   {
-   "id": "liqcrisis",
-   "name": "全球流动性危机状态",
-   "from": "ELEVATED",
-   "to": "NORMAL"
+   "id": "us10ybe",
+   "name": "美国10年期盈亏平衡通胀",
+   "from": "EXTREME",
+   "to": "ELEVATED"
   },
   {
-   "id": "natgas",
-   "name": "美国天然气",
-   "from": "ELEVATED",
-   "to": "NORMAL"
+   "id": "infl5y5y",
+   "name": "美国5y5y通胀互换",
+   "from": "EXTREME",
+   "to": "ELEVATED"
   },
   {
-   "id": "lmecopperinv",
-   "name": "LME铜库存",
+   "id": "vvix",
+   "name": "VVIX",
    "from": "ELEVATED",
-   "to": "NORMAL"
+   "to": "EXTREME"
+  },
+  {
+   "id": "us10y",
+   "name": "美国10年期国债收益率",
+   "from": "DIVERGENCE",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "dxy",
+   "name": "美元指数",
+   "from": "DIVERGENCE",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "ndx",
+   "name": "纳斯达克100",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "us2y",
+   "name": "美国2年期国债收益率",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "sox",
+   "name": "美国半导体指数(SOX)",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "gammaproxy",
+   "name": "期权做市商Gamma代理",
+   "from": "NORMAL",
+   "to": "ELEVATED"
   }
  ],
  "pathChanges": [
-  "路径E · 流动性冲击: ACTIVE → PARTIAL"
+  "路径E · 流动性冲击: PARTIAL → INACTIVE"
  ],
  "divAdded": [],
- "divRemoved": []
+ "divRemoved": [
+  "美债收益率上行 vs 美元走弱(对抗型)"
+ ]
 }
