@@ -1,27 +1,95 @@
 {
- "since": "2026-12-18T01:42:04+00:00",
- "generatedAt": "2026-12-18T15:58:49+00:00",
+ "since": "2026-12-18T15:58:49+00:00",
+ "generatedAt": "2026-12-19T01:34:16+00:00",
  "nodeChanges": [
   {
-   "id": "reits",
-   "name": "美国房地产REITs",
+   "id": "us10y",
+   "name": "美国10年期国债收益率",
    "from": "ELEVATED",
    "to": "EXTREME"
   },
   {
-   "id": "riskoff",
-   "name": "Risk-off状态",
+   "id": "igspread",
+   "name": "美国投资级信用利差",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "us30y",
+   "name": "美国30年期国债收益率",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "us5y",
+   "name": "美国5年期国债收益率",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "cdxig",
+   "name": "CDX IG",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "rrp",
+   "name": "美联储隔夜逆回购(RRP)",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "em",
+   "name": "新兴市场股指(MSCI EM)",
+   "from": "NORMAL",
+   "to": "DIVERGENCE"
+  },
+  {
+   "id": "us20y",
+   "name": "美国20年期国债收益率",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "reits",
+   "name": "美国房地产REITs",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "fedpath",
+   "name": "美联储政策利率预期(1Y远期)",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "dxy",
+   "name": "美元指数",
+   "from": "ELEVATED",
+   "to": "DIVERGENCE"
+  },
+  {
+   "id": "riskappetite",
+   "name": "全球风险偏好指数",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "spx",
+   "name": "标普500",
    "from": "NORMAL",
    "to": "ELEVATED"
   },
   {
    "id": "tlt",
    "name": "美国长期国债指数(TLT)",
-   "from": "NORMAL",
-   "to": "ELEVATED"
+   "from": "ELEVATED",
+   "to": "NORMAL"
   }
  ],
  "pathChanges": [],
- "divAdded": [],
+ "divAdded": [
+  "美元指数 与 新兴市场股指(MSCI EM) 走势背离(边扫描)"
+ ],
  "divRemoved": []
 }
