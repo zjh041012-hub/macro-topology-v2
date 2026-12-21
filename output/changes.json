@@ -1,95 +1,89 @@
 {
- "since": "2026-12-18T15:58:49+00:00",
- "generatedAt": "2026-12-19T01:34:16+00:00",
+ "since": "2026-12-19T01:34:16+00:00",
+ "generatedAt": "2026-12-21T19:24:00+00:00",
  "nodeChanges": [
   {
-   "id": "us10y",
-   "name": "美国10年期国债收益率",
-   "from": "ELEVATED",
-   "to": "EXTREME"
-  },
-  {
-   "id": "igspread",
-   "name": "美国投资级信用利差",
+   "id": "geopolitics",
+   "name": "地缘政治风险指数",
    "from": "EXTREME",
-   "to": "ELEVATED"
+   "to": "NORMAL"
   },
   {
-   "id": "us30y",
-   "name": "美国30年期国债收益率",
-   "from": "ELEVATED",
-   "to": "EXTREME"
-  },
-  {
-   "id": "us5y",
-   "name": "美国5年期国债收益率",
-   "from": "ELEVATED",
-   "to": "EXTREME"
-  },
-  {
-   "id": "cdxig",
-   "name": "CDX IG",
-   "from": "EXTREME",
-   "to": "ELEVATED"
-  },
-  {
-   "id": "rrp",
-   "name": "美联储隔夜逆回购(RRP)",
+   "id": "vvix",
+   "name": "VVIX",
    "from": "EXTREME",
    "to": "ELEVATED"
   },
   {
    "id": "em",
    "name": "新兴市场股指(MSCI EM)",
-   "from": "NORMAL",
-   "to": "DIVERGENCE"
-  },
-  {
-   "id": "us20y",
-   "name": "美国20年期国债收益率",
-   "from": "ELEVATED",
-   "to": "EXTREME"
-  },
-  {
-   "id": "reits",
-   "name": "美国房地产REITs",
-   "from": "EXTREME",
-   "to": "ELEVATED"
+   "from": "DIVERGENCE",
+   "to": "NORMAL"
   },
   {
    "id": "fedpath",
    "name": "美联储政策利率预期(1Y远期)",
-   "from": "NORMAL",
-   "to": "ELEVATED"
+   "from": "ELEVATED",
+   "to": "NORMAL"
   },
   {
    "id": "dxy",
    "name": "美元指数",
+   "from": "DIVERGENCE",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "ndx",
+   "name": "纳斯达克100",
    "from": "ELEVATED",
-   "to": "DIVERGENCE"
+   "to": "NORMAL"
   },
   {
    "id": "riskappetite",
    "name": "全球风险偏好指数",
-   "from": "NORMAL",
-   "to": "ELEVATED"
+   "from": "ELEVATED",
+   "to": "NORMAL"
   },
   {
    "id": "spx",
    "name": "标普500",
-   "from": "NORMAL",
-   "to": "ELEVATED"
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "sox",
+   "name": "美国半导体指数(SOX)",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "riskoff",
+   "name": "Risk-off状态",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "gasoline",
+   "name": "美国汽油零售价",
+   "from": "ELEVATED",
+   "to": "NORMAL"
   },
   {
    "id": "tlt",
    "name": "美国长期国债指数(TLT)",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "audusd",
+   "name": "澳元兑美元",
    "from": "ELEVATED",
    "to": "NORMAL"
   }
  ],
  "pathChanges": [],
- "divAdded": [
+ "divAdded": [],
+ "divRemoved": [
   "美元指数 与 新兴市场股指(MSCI EM) 走势背离(边扫描)"
- ],
- "divRemoved": []
+ ]
 }
