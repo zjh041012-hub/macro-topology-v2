@@ -1,18 +1,42 @@
 {
- "since": "2026-12-21T19:24:00+00:00",
- "generatedAt": "2026-12-22T03:29:43+00:00",
+ "since": "2026-12-22T03:29:43+00:00",
+ "generatedAt": "2026-12-22T17:09:39+00:00",
  "nodeChanges": [
   {
-   "id": "infl5y5y",
-   "name": "美国5y5y通胀互换",
-   "from": "ELEVATED",
-   "to": "NORMAL"
+   "id": "hyspread",
+   "name": "美国高收益债信用利差",
+   "from": "EXTREME",
+   "to": "ELEVATED"
   },
   {
-   "id": "geopolitics",
-   "name": "地缘政治风险指数",
+   "id": "cdxhy",
+   "name": "CDX HY",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "sofr",
+   "name": "SOFR",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "reits",
+   "name": "美国房地产REITs",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "gasoline",
+   "name": "美国汽油零售价",
    "from": "NORMAL",
    "to": "ELEVATED"
+  },
+  {
+   "id": "gbpusd",
+   "name": "英镑兑美元",
+   "from": "ELEVATED",
+   "to": "NORMAL"
   }
  ],
  "pathChanges": [],
