@@ -1,60 +1,18 @@
 {
- "since": "2026-12-22T17:09:39+00:00",
- "generatedAt": "2026-12-23T02:47:52+00:00",
+ "since": "2026-12-23T02:47:52+00:00",
+ "generatedAt": "2026-12-23T16:52:52+00:00",
  "nodeChanges": [
-  {
-   "id": "debtceiling",
-   "name": "债务上限博弈风险",
-   "from": "NORMAL",
-   "to": "EXTREME"
-  },
-  {
-   "id": "us2y",
-   "name": "美国2年期国债收益率",
-   "from": "ELEVATED",
-   "to": "EXTREME"
-  },
-  {
-   "id": "cutsexp",
-   "name": "市场隐含未来12个月降息次数",
-   "from": "ELEVATED",
-   "to": "EXTREME"
-  },
-  {
-   "id": "rrp",
-   "name": "美联储隔夜逆回购(RRP)",
-   "from": "ELEVATED",
-   "to": "EXTREME"
-  },
   {
    "id": "aluminum",
    "name": "铝(沪铝主力)",
-   "from": "EXTREME",
-   "to": "ELEVATED"
+   "from": "ELEVATED",
+   "to": "EXTREME"
   },
   {
    "id": "reits",
    "name": "美国房地产REITs",
-   "from": "EXTREME",
-   "to": "ELEVATED"
-  },
-  {
-   "id": "infl5y5y",
-   "name": "美国5y5y通胀互换",
-   "from": "NORMAL",
-   "to": "ELEVATED"
-  },
-  {
-   "id": "geopolitics",
-   "name": "地缘政治风险指数",
    "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "gbpusd",
-   "name": "英镑兑美元",
-   "from": "NORMAL",
-   "to": "ELEVATED"
+   "to": "EXTREME"
   }
  ],
  "pathChanges": [],
