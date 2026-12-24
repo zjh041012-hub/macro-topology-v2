@@ -1,23 +1,29 @@
 {
- "since": "2026-12-23T16:52:52+00:00",
- "generatedAt": "2026-12-24T02:55:57+00:00",
+ "since": "2026-12-24T02:55:57+00:00",
+ "generatedAt": "2026-12-24T16:48:28+00:00",
  "nodeChanges": [
   {
-   "id": "rrp",
-   "name": "美联储隔夜逆回购(RRP)",
-   "from": "EXTREME",
-   "to": "NORMAL"
-  },
-  {
-   "id": "usdcny",
-   "name": "美元兑人民币",
+   "id": "vvix",
+   "name": "VVIX",
    "from": "ELEVATED",
    "to": "EXTREME"
   },
   {
-   "id": "cutsexp",
-   "name": "市场隐含未来12个月降息次数",
-   "from": "EXTREME",
+   "id": "sofr",
+   "name": "SOFR",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "spx",
+   "name": "标普500",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "riskoff",
+   "name": "Risk-off状态",
+   "from": "NORMAL",
    "to": "ELEVATED"
   }
  ],
