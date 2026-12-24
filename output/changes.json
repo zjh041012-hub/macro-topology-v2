@@ -1,18 +1,24 @@
 {
- "since": "2026-12-23T02:47:52+00:00",
- "generatedAt": "2026-12-23T16:52:52+00:00",
+ "since": "2026-12-23T16:52:52+00:00",
+ "generatedAt": "2026-12-24T02:55:57+00:00",
  "nodeChanges": [
   {
-   "id": "aluminum",
-   "name": "铝(沪铝主力)",
+   "id": "rrp",
+   "name": "美联储隔夜逆回购(RRP)",
+   "from": "EXTREME",
+   "to": "NORMAL"
+  },
+  {
+   "id": "usdcny",
+   "name": "美元兑人民币",
    "from": "ELEVATED",
    "to": "EXTREME"
   },
   {
-   "id": "reits",
-   "name": "美国房地产REITs",
-   "from": "ELEVATED",
-   "to": "EXTREME"
+   "id": "cutsexp",
+   "name": "市场隐含未来12个月降息次数",
+   "from": "EXTREME",
+   "to": "ELEVATED"
   }
  ],
  "pathChanges": [],
