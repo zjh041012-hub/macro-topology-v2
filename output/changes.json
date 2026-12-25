@@ -1,32 +1,7 @@
 {
- "since": "2026-12-24T16:48:28+00:00",
- "generatedAt": "2026-12-25T02:46:26+00:00",
- "nodeChanges": [
-  {
-   "id": "vvix",
-   "name": "VVIX",
-   "from": "EXTREME",
-   "to": "ELEVATED"
-  },
-  {
-   "id": "sofr",
-   "name": "SOFR",
-   "from": "EXTREME",
-   "to": "ELEVATED"
-  },
-  {
-   "id": "riskoff",
-   "name": "Risk-off状态",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "infl5y5y",
-   "name": "美国5y5y通胀互换",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  }
- ],
+ "since": "2026-12-25T02:46:26+00:00",
+ "generatedAt": "2026-12-25T16:50:18+00:00",
+ "nodeChanges": [],
  "pathChanges": [],
  "divAdded": [],
  "divRemoved": []
