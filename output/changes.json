@@ -1,7 +1,14 @@
 {
- "since": "2026-12-25T02:46:26+00:00",
- "generatedAt": "2026-12-25T16:50:18+00:00",
- "nodeChanges": [],
+ "since": "2026-12-25T16:50:18+00:00",
+ "generatedAt": "2026-12-26T02:35:43+00:00",
+ "nodeChanges": [
+  {
+   "id": "usdcny",
+   "name": "美元兑人民币",
+   "from": "EXTREME",
+   "to": "ELEVATED"
+  }
+ ],
  "pathChanges": [],
  "divAdded": [],
  "divRemoved": []
