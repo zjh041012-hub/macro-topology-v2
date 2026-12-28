@@ -1,12 +1,30 @@
 {
- "since": "2026-12-25T16:50:18+00:00",
- "generatedAt": "2026-12-26T02:35:43+00:00",
+ "since": "2026-12-26T02:35:43+00:00",
+ "generatedAt": "2026-12-28T20:19:01+00:00",
  "nodeChanges": [
   {
    "id": "usdcny",
    "name": "美元兑人民币",
+   "from": "ELEVATED",
+   "to": "EXTREME"
+  },
+  {
+   "id": "debtceiling",
+   "name": "债务上限博弈风险",
    "from": "EXTREME",
    "to": "ELEVATED"
+  },
+  {
+   "id": "us3m",
+   "name": "美国3个月国库券收益率",
+   "from": "NORMAL",
+   "to": "ELEVATED"
+  },
+  {
+   "id": "gasoline",
+   "name": "美国汽油零售价",
+   "from": "ELEVATED",
+   "to": "NORMAL"
   }
  ],
  "pathChanges": [],
