@@ -1,24 +1,36 @@
 {
- "since": "2026-12-29T04:24:06+00:00",
- "generatedAt": "2026-12-29T17:33:06+00:00",
+ "since": "2026-12-29T17:33:06+00:00",
+ "generatedAt": "2026-12-30T02:57:53+00:00",
  "nodeChanges": [
   {
-   "id": "vvix",
-   "name": "VVIX",
+   "id": "cutsexp",
+   "name": "市场隐含未来12个月降息次数",
    "from": "EXTREME",
    "to": "ELEVATED"
   },
   {
-   "id": "spx",
-   "name": "标普500",
+   "id": "fedbs",
+   "name": "美联储资产负债表",
    "from": "ELEVATED",
    "to": "NORMAL"
   },
   {
-   "id": "gbpusd",
-   "name": "英镑兑美元",
+   "id": "chipetf",
+   "name": "芯片ETF",
    "from": "NORMAL",
    "to": "ELEVATED"
+  },
+  {
+   "id": "bankloans",
+   "name": "美国商业银行贷款(同比)",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "em",
+   "name": "新兴市场股指(MSCI EM)",
+   "from": "ELEVATED",
+   "to": "NORMAL"
   }
  ],
  "pathChanges": [],
