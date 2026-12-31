@@ -1,47 +1,39 @@
 {
- "since": "2026-12-30T17:18:07+00:00",
- "generatedAt": "2026-12-31T02:59:22+00:00",
+ "since": "2026-12-31T02:59:22+00:00",
+ "generatedAt": "2026-12-31T17:31:15+00:00",
  "nodeChanges": [
   {
-   "id": "gold",
-   "name": "黄金",
-   "from": "NORMAL",
-   "to": "DIVERGENCE"
-  },
-  {
-   "id": "geopolitics",
-   "name": "地缘政治风险指数",
-   "from": "NORMAL",
-   "to": "DIVERGENCE"
-  },
-  {
-   "id": "sofr",
-   "name": "SOFR",
+   "id": "tlt",
+   "name": "美国长期国债指数(TLT)",
    "from": "ELEVATED",
    "to": "EXTREME"
   },
   {
-   "id": "reits",
-   "name": "美国房地产REITs",
-   "from": "EXTREME",
-   "to": "ELEVATED"
+   "id": "crb",
+   "name": "CRB商品指数",
+   "from": "ELEVATED",
+   "to": "NORMAL"
   },
   {
-   "id": "chipetf",
-   "name": "芯片ETF",
+   "id": "vvix",
+   "name": "VVIX",
+   "from": "ELEVATED",
+   "to": "NORMAL"
+  },
+  {
+   "id": "rut",
+   "name": "罗素2000",
    "from": "NORMAL",
    "to": "ELEVATED"
   },
   {
-   "id": "rrp",
-   "name": "美联储隔夜逆回购(RRP)",
+   "id": "utilities",
+   "name": "美国公用事业指数",
    "from": "NORMAL",
    "to": "ELEVATED"
   }
  ],
  "pathChanges": [],
- "divAdded": [
-  "地缘风险升级 vs 黄金避险买盘缺席(对抗型)"
- ],
+ "divAdded": [],
  "divRemoved": []
 }
