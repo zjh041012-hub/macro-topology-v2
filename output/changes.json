@@ -1,65 +1,21 @@
 {
- "since": "2026-12-31T17:31:15+00:00",
- "generatedAt": "2027-01-01T03:04:41+00:00",
+ "since": "2027-01-01T03:04:41+00:00",
+ "generatedAt": "2027-01-01T17:42:53+00:00",
  "nodeChanges": [
   {
-   "id": "dxy",
-   "name": "美元指数",
-   "from": "ELEVATED",
-   "to": "EXTREME"
-  },
-  {
-   "id": "us2y",
-   "name": "美国2年期国债收益率",
-   "from": "EXTREME",
-   "to": "ELEVATED"
-  },
-  {
-   "id": "geopolitics",
-   "name": "地缘政治风险指数",
-   "from": "DIVERGENCE",
-   "to": "NORMAL"
-  },
-  {
-   "id": "rrp",
-   "name": "美联储隔夜逆回购(RRP)",
-   "from": "ELEVATED",
+   "id": "termprem",
+   "name": "美债10Y期限溢价",
+   "from": "NORMAL",
    "to": "EXTREME"
   },
   {
    "id": "gold",
    "name": "黄金",
-   "from": "DIVERGENCE",
-   "to": "ELEVATED"
-  },
-  {
-   "id": "us3m",
-   "name": "美国3个月国库券收益率",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "em",
-   "name": "新兴市场股指(MSCI EM)",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "debtceiling",
-   "name": "债务上限博弈风险",
-   "from": "ELEVATED",
-   "to": "NORMAL"
-  },
-  {
-   "id": "utilities",
-   "name": "美国公用事业指数",
    "from": "ELEVATED",
    "to": "NORMAL"
   }
  ],
  "pathChanges": [],
  "divAdded": [],
- "divRemoved": [
-  "地缘风险升级 vs 黄金避险买盘缺席(对抗型)"
- ]
+ "divRemoved": []
 }
