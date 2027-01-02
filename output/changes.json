@@ -1,18 +1,12 @@
 {
- "since": "2027-01-01T03:04:41+00:00",
- "generatedAt": "2027-01-01T17:42:53+00:00",
+ "since": "2027-01-01T17:42:53+00:00",
+ "generatedAt": "2027-01-02T02:53:35+00:00",
  "nodeChanges": [
   {
-   "id": "termprem",
-   "name": "美债10Y期限溢价",
-   "from": "NORMAL",
-   "to": "EXTREME"
-  },
-  {
-   "id": "gold",
-   "name": "黄金",
-   "from": "ELEVATED",
-   "to": "NORMAL"
+   "id": "usdcny",
+   "name": "美元兑人民币",
+   "from": "EXTREME",
+   "to": "ELEVATED"
   }
  ],
  "pathChanges": [],

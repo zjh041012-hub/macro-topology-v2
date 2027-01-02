@@ -3456,19 +3456,19 @@
   ]
  },
  {
-  "value": 6.65,
-  "change1d": -0.76,
-  "change5d": -0.76,
-  "change20d": -0.09,
-  "change60d": -0.71,
-  "percentile": 0,
+  "value": 6.71,
+  "change1d": 0.0,
+  "change5d": 0.0,
+  "change20d": 0.68,
+  "change60d": 0.05,
+  "percentile": 9,
   "id": "usdcny",
   "name": "美元兑人民币",
   "category": "fx",
   "priority": "P1",
   "unit": "",
   "description": "人民币随美元走弱小幅升值,波动可控。",
-  "status": "EXTREME",
+  "status": "ELEVATED",
   "stale": false,
   "quality": "live",
   "history": [
@@ -3710,17 +3710,17 @@
    },
    {
     "date": "01-01",
-    "value": 6.654
+    "value": 6.705
    }
   ]
  },
  {
   "value": 1.06,
-  "change1d": -0.43,
-  "change5d": -1.15,
-  "change20d": -2.42,
-  "change60d": -5.9,
-  "percentile": 10,
+  "change1d": 0.0,
+  "change5d": -0.73,
+  "change20d": -2.0,
+  "change60d": -5.49,
+  "percentile": 11,
   "id": "eurusd",
   "name": "欧元兑美元",
   "category": "fx",
@@ -3969,17 +3969,17 @@
    },
    {
     "date": "01-01",
-    "value": 1.055
+    "value": 1.06
    }
   ]
  },
  {
-  "value": 162.55,
-  "change1d": 0.08,
-  "change5d": 0.46,
-  "change20d": 1.0,
-  "change60d": 2.84,
-  "percentile": 99,
+  "value": 162.43,
+  "change1d": 0.0,
+  "change5d": 0.38,
+  "change20d": 0.93,
+  "change60d": 2.76,
+  "percentile": 98,
   "id": "usdjpy",
   "name": "美元兑日元",
   "category": "fx",
@@ -4228,7 +4228,7 @@
    },
    {
     "date": "01-01",
-    "value": 162.55
+    "value": 162.427
    }
   ]
  },
@@ -4257,11 +4257,11 @@
  },
  {
   "value": 1.27,
-  "change1d": -0.27,
-  "change5d": -0.65,
-  "change20d": -2.31,
-  "change60d": -4.25,
-  "percentile": 15,
+  "change1d": 0.0,
+  "change5d": -0.39,
+  "change20d": -2.04,
+  "change60d": -3.99,
+  "percentile": 19,
   "id": "gbpusd",
   "name": "英镑兑美元",
   "category": "fx",
@@ -4510,17 +4510,17 @@
    },
    {
     "date": "01-01",
-    "value": 1.267
+    "value": 1.27
    }
   ]
  },
  {
   "value": 0.65,
-  "change1d": 0.09,
-  "change5d": -0.39,
-  "change20d": -2.16,
-  "change60d": -6.92,
-  "percentile": 21,
+  "change1d": 0.0,
+  "change5d": -0.49,
+  "change20d": -2.25,
+  "change60d": -7.01,
+  "percentile": 20,
   "id": "audusd",
   "name": "澳元兑美元",
   "category": "fx",
@@ -4769,7 +4769,7 @@
    },
    {
     "date": "01-01",
-    "value": 0.648
+    "value": 0.647
    }
   ]
  },
@@ -23449,250 +23449,8 @@
   "unit": "idx",
   "description": "高股息防御属性在利率冲击中相对抗跌。",
   "status": "EXTREME",
-  "stale": false,
-  "quality": "live",
-  "history": [
-   {
-    "date": "10-12",
-    "value": 3.447
-   },
-   {
-    "date": "10-13",
-    "value": 3.473
-   },
-   {
-    "date": "10-14",
-    "value": 3.499
-   },
-   {
-    "date": "10-15",
-    "value": 3.406
-   },
-   {
-    "date": "10-16",
-    "value": 3.43
-   },
-   {
-    "date": "10-19",
-    "value": 3.463
-   },
-   {
-    "date": "10-20",
-    "value": 3.416
-   },
-   {
-    "date": "10-21",
-    "value": 3.385
-   },
-   {
-    "date": "10-22",
-    "value": 3.327
-   },
-   {
-    "date": "10-23",
-    "value": 3.31
-   },
-   {
-    "date": "10-26",
-    "value": 3.357
-   },
-   {
-    "date": "10-27",
-    "value": 3.397
-   },
-   {
-    "date": "10-28",
-    "value": 3.383
-   },
-   {
-    "date": "10-29",
-    "value": 3.42
-   },
-   {
-    "date": "10-30",
-    "value": 3.46
-   },
-   {
-    "date": "11-02",
-    "value": 3.44
-   },
-   {
-    "date": "11-03",
-    "value": 3.438
-   },
-   {
-    "date": "11-04",
-    "value": 3.423
-   },
-   {
-    "date": "11-05",
-    "value": 3.348
-   },
-   {
-    "date": "11-06",
-    "value": 3.371
-   },
-   {
-    "date": "11-09",
-    "value": 3.402
-   },
-   {
-    "date": "11-10",
-    "value": 3.377
-   },
-   {
-    "date": "11-11",
-    "value": 3.373
-   },
-   {
-    "date": "11-12",
-    "value": 3.357
-   },
-   {
-    "date": "11-13",
-    "value": 3.374
-   },
-   {
-    "date": "11-16",
-    "value": 3.428
-   },
-   {
-    "date": "11-17",
-    "value": 3.416
-   },
-   {
-    "date": "11-18",
-    "value": 3.436
-   },
-   {
-    "date": "11-19",
-    "value": 3.416
-   },
-   {
-    "date": "11-20",
-    "value": 3.429
-   },
-   {
-    "date": "11-23",
-    "value": 3.394
-   },
-   {
-    "date": "11-24",
-    "value": 3.38
-   },
-   {
-    "date": "11-25",
-    "value": 3.367
-   },
-   {
-    "date": "11-26",
-    "value": 3.407
-   },
-   {
-    "date": "11-27",
-    "value": 3.395
-   },
-   {
-    "date": "11-30",
-    "value": 3.373
-   },
-   {
-    "date": "12-01",
-    "value": 3.402
-   },
-   {
-    "date": "12-02",
-    "value": 3.391
-   },
-   {
-    "date": "12-03",
-    "value": 3.379
-   },
-   {
-    "date": "12-04",
-    "value": 3.373
-   },
-   {
-    "date": "12-07",
-    "value": 3.409
-   },
-   {
-    "date": "12-08",
-    "value": 3.43
-   },
-   {
-    "date": "12-09",
-    "value": 3.423
-   },
-   {
-    "date": "12-10",
-    "value": 3.422
-   },
-   {
-    "date": "12-11",
-    "value": 3.412
-   },
-   {
-    "date": "12-14",
-    "value": 3.455
-   },
-   {
-    "date": "12-15",
-    "value": 3.453
-   },
-   {
-    "date": "12-16",
-    "value": 3.449
-   },
-   {
-    "date": "12-17",
-    "value": 3.43
-   },
-   {
-    "date": "12-18",
-    "value": 3.45
-   },
-   {
-    "date": "12-21",
-    "value": 3.424
-   },
-   {
-    "date": "12-22",
-    "value": 3.45
-   },
-   {
-    "date": "12-23",
-    "value": 3.48
-   },
-   {
-    "date": "12-24",
-    "value": 3.458
-   },
-   {
-    "date": "12-25",
-    "value": 3.47
-   },
-   {
-    "date": "12-28",
-    "value": 3.491
-   },
-   {
-    "date": "12-29",
-    "value": 3.492
-   },
-   {
-    "date": "12-30",
-    "value": 3.541
-   },
-   {
-    "date": "12-31",
-    "value": 3.519
-   },
-   {
-    "date": "01-01",
-    "value": 3.519
-   }
-  ]
+  "stale": true,
+  "quality": "stale"
  },
  {
   "value": 7.3,
@@ -23708,250 +23466,8 @@
   "unit": "元",
   "description": "境内黄金ETF份额与净值齐升。",
   "status": "NORMAL",
-  "stale": false,
-  "quality": "live",
-  "history": [
-   {
-    "date": "10-12",
-    "value": 8.585
-   },
-   {
-    "date": "10-13",
-    "value": 8.599
-   },
-   {
-    "date": "10-14",
-    "value": 8.501
-   },
-   {
-    "date": "10-15",
-    "value": 8.472
-   },
-   {
-    "date": "10-16",
-    "value": 8.554
-   },
-   {
-    "date": "10-19",
-    "value": 8.553
-   },
-   {
-    "date": "10-20",
-    "value": 8.457
-   },
-   {
-    "date": "10-21",
-    "value": 8.412
-   },
-   {
-    "date": "10-22",
-    "value": 8.36
-   },
-   {
-    "date": "10-23",
-    "value": 8.199
-   },
-   {
-    "date": "10-26",
-    "value": 8.185
-   },
-   {
-    "date": "10-27",
-    "value": 8.167
-   },
-   {
-    "date": "10-28",
-    "value": 8.226
-   },
-   {
-    "date": "10-29",
-    "value": 8.224
-   },
-   {
-    "date": "10-30",
-    "value": 8.115
-   },
-   {
-    "date": "11-02",
-    "value": 7.941
-   },
-   {
-    "date": "11-03",
-    "value": 7.989
-   },
-   {
-    "date": "11-04",
-    "value": 8.229
-   },
-   {
-    "date": "11-05",
-    "value": 8.42
-   },
-   {
-    "date": "11-06",
-    "value": 8.253
-   },
-   {
-    "date": "11-09",
-    "value": 8.375
-   },
-   {
-    "date": "11-10",
-    "value": 8.398
-   },
-   {
-    "date": "11-11",
-    "value": 8.289
-   },
-   {
-    "date": "11-12",
-    "value": 8.085
-   },
-   {
-    "date": "11-13",
-    "value": 7.954
-   },
-   {
-    "date": "11-16",
-    "value": 7.852
-   },
-   {
-    "date": "11-17",
-    "value": 7.897
-   },
-   {
-    "date": "11-18",
-    "value": 7.707
-   },
-   {
-    "date": "11-19",
-    "value": 7.612
-   },
-   {
-    "date": "11-20",
-    "value": 7.282
-   },
-   {
-    "date": "11-23",
-    "value": 7.396
-   },
-   {
-    "date": "11-24",
-    "value": 7.391
-   },
-   {
-    "date": "11-25",
-    "value": 7.169
-   },
-   {
-    "date": "11-26",
-    "value": 7.27
-   },
-   {
-    "date": "11-27",
-    "value": 7.441
-   },
-   {
-    "date": "11-30",
-    "value": 7.442
-   },
-   {
-    "date": "12-01",
-    "value": 7.411
-   },
-   {
-    "date": "12-02",
-    "value": 7.348
-   },
-   {
-    "date": "12-03",
-    "value": 7.499
-   },
-   {
-    "date": "12-04",
-    "value": 7.428
-   },
-   {
-    "date": "12-07",
-    "value": 7.663
-   },
-   {
-    "date": "12-08",
-    "value": 7.72
-   },
-   {
-    "date": "12-09",
-    "value": 7.655
-   },
-   {
-    "date": "12-10",
-    "value": 7.709
-   },
-   {
-    "date": "12-11",
-    "value": 7.473
-   },
-   {
-    "date": "12-14",
-    "value": 7.574
-   },
-   {
-    "date": "12-15",
-    "value": 7.563
-   },
-   {
-    "date": "12-16",
-    "value": 7.546
-   },
-   {
-    "date": "12-17",
-    "value": 7.557
-   },
-   {
-    "date": "12-18",
-    "value": 7.523
-   },
-   {
-    "date": "12-21",
-    "value": 7.493
-   },
-   {
-    "date": "12-22",
-    "value": 7.38
-   },
-   {
-    "date": "12-23",
-    "value": 7.375
-   },
-   {
-    "date": "12-24",
-    "value": 7.471
-   },
-   {
-    "date": "12-25",
-    "value": 7.407
-   },
-   {
-    "date": "12-28",
-    "value": 7.372
-   },
-   {
-    "date": "12-29",
-    "value": 7.386
-   },
-   {
-    "date": "12-30",
-    "value": 7.277
-   },
-   {
-    "date": "12-31",
-    "value": 7.297
-   },
-   {
-    "date": "01-01",
-    "value": 7.297
-   }
-  ]
+  "stale": true,
+  "quality": "stale"
  },
  {
   "value": 187.92,
